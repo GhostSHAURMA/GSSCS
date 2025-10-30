@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "ma.shaur.gsscs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+  	"client.KeyMappingAccessor",
+  	"client.GuiGraphicsInvoker"
+  ],
+  "mixins": [
+  	"LargeFireballAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

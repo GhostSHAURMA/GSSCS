@@ -1,0 +1,15 @@
+{
+	"key.gsscs.cast": "Заклинание",
+	"key.category.gsscs.category": "GSSCS",
+
+	"gsscs.message.void.loud": "\u00A7kAAAAAAAAAAAAAAAAAAAAAAAA\u00A7r... громко ...\u00A7kAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+	"gsscs.message.void.silence": "МОЛЧАТЬ",
+	
+	"gsscs.guide_book.view.title": "Справочник по волщебству",
+	"gsscs.guide_book.view.distance": "Расстояние: %1$s",
+	"gsscs.guide_book.view.symbol": "Сивмол \"%1$s\"",
+	"gsscs.guide_book.view.form_symbol": "Символ формы \"%1$s\"",
+	"gsscs.guide_book.view.affect_symbol": "Символ влияния \"%1$s\"",
+	"gsscs.guide_book.view.element_symbol": "Символ элемента \"%1$s\"",
+	"gsscs.guide_book.view.text": "  Итак, ты хочешь начуиться магии..\n  На самом деле, это просто!\n  Создавай чары, соединяя символ формы, любое колличество символов влияния и опциональный символ элемента!\n  В этой книге можно потренироваться рисовать символы!"
+}

@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[10,)"
+issueTrackerURL = "https://github.com/GhostSHAURMA/GSSCS/issues"
+license = "GPL-3.0"
+
+logoFile = "icon.png"
+
+[[mods]]
+modId = "gsscs"
+version = "${version}"
+displayName = "GhostSHAURMA's Simple Complex Spells"
+displayURL = "https://modrinth.com/mod/gsscs"
+authors = "GhostSHAURMA"
+description = '''
+Another generic magic mod
+'''
+
+[[dependencies.gsscs]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.9,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.gsscs]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.10,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "gsscs.mixins.json"

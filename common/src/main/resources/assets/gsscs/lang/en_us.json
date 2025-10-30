@@ -1,0 +1,17 @@
+{
+	"key.gsscs.cast": "Cast spell",
+	"key.category.gsscs.category": "GSSCS keys",
+
+	"gsscs.message.void.loud": "\u00A7kAAAAAAAAAAAAAAAAAAAAAAAA\u00A7r... loud ...\u00A7kAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+	"gsscs.message.void.silence": "SILENCE",
+	
+	"item.gsscs.guide_book": "GhostSHAURMA's Simple Complex Spells",
+	
+	"gsscs.guide_book.view.title": "GhostSHAURMA's Book'o Magic",
+	"gsscs.guide_book.view.distance": "Distance: %1$s",
+	"gsscs.guide_book.view.symbol": "Symbol \"%1$s\"",
+	"gsscs.guide_book.view.form_symbol": "Form symbol \"%1$s\"",
+	"gsscs.guide_book.view.affect_symbol": "Affect symbol \"%1$s\"",
+	"gsscs.guide_book.view.element_symbol": "Element symbol \"%1$s\"",
+	"gsscs.guide_book.view.text": "  So you wanna learn magic..\n  It's simple, actually!\n  Make complex spells by stringing together a form symbol, any ammount of affect sumbols and an optional element symbol!\n  You can practice drawing symbols inside this book!"
+}

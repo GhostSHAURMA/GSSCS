@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "gsscs",
+  "version": "${version}",
+  "name": "GhostSHAURMA's Simple Complex Spells",
+  "description": "Another generic magic mod",
+  "authors": [
+    "GhostSHAURMA"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/gsscs",
+		"issues": "https://github.com/GhostSHAURMA/GSSCS/issues",
+    "sources": "https://github.com/GhostSHAURMA/GSSCS"
+  },
+  "license": "GPL-3.0",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ma.shaur.gsscs.fabric.GSSCSFabric"
+    ],
+    "client": [
+      "ma.shaur.gsscs.fabric.client.GSSCSClientFabric"
+    ]
+  },
+  "mixins": [
+    "gsscs.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.9",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
