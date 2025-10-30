@@ -9,7 +9,7 @@
   ],
   "contact": {
     "homepage": "https://modrinth.com/mod/gsscs",
-		"issues": "https://github.com/GhostSHAURMA/GSSCS/issues",
+	"issues": "https://github.com/GhostSHAURMA/GSSCS/issues",
     "sources": "https://github.com/GhostSHAURMA/GSSCS"
   },
   "license": "GPL-3.0",
@@ -30,6 +30,7 @@
     "fabricloader": ">=0.17.2",
     "minecraft": "~1.21.9",
     "java": ">=21",
-    "fabric-api": "*"
+    "fabric-api": "*",
+    "architectury": ">=18.0.5"
   }
 }
